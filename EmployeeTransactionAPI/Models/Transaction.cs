@@ -1,4 +1,6 @@
-﻿namespace EmployeeTransactionAPI.Models
+﻿using System.Text.Json.Serialization;
+
+namespace EmployeeTransactionAPI.Models
 {
     public class Transaction
     {
@@ -12,6 +14,7 @@
 
         public DateTime CreatedDate { get; set; } = DateTime.UtcNow;
 
+        [JsonIgnore]
         public Employee? Employee { get; set; }
     }
 }
